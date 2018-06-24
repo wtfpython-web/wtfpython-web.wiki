@@ -8,13 +8,16 @@
 
 To obtain an invite check out https://github.com/wtfpython-web/wtfpython-web/issues/11
 
-Congratulations! Now that you are part of our organization, you can start working on issues. If you are familiar with git, you can skip the next section and pick an issue.
+Congratulations! Now that you are part of our organization, you can start working on issues. If you are familiar with git, you can skip to the next section and pick an issue.
 
-If you have any questions, ask them in a precise and respectful way that maximizes your chances of getting the answer you’re looking for.
+### If you feel stuck at any moment during the entire contribution process
+- If you have any questions, ask them in the channel in a precise and respectful way that maximizes your chances of getting the answer you’re looking for.
+- Or you can create an issue with a Help label like [this](https://github.com/wtfpython-web/wtfpython-web/issues/16).
 
-We use GitHub to manage our repository. If you’re not familiar with git/GitHub, we strongly recommend following a tutorial, such as this one.
+**Note:** GSSoC participants are rewarded for helping others out! If you help some other person in a help labeled issue, you get extra point. And in general, that's how open source works! We help each-other to collectively improve our skills.
 
-**For basic git knowledge required for this project, please check out [this](https://api.coala.io/en/latest/Developers/Git_Basics.html) link**
+Coming back to the workflow, we use GitHub to manage our repository. If you’re not familiar with git/GitHub, we strongly recommend following a tutorial, such as this one:
+- **For basic git knowledge required for this project, please check out [this](https://api.coala.io/en/latest/Developers/Git_Basics.html) link**
 
 
 ## Step 2. Picking Up an Issue
@@ -24,27 +27,31 @@ Now pick an issue which isn’t assigned and which you would like to fix. Leave 
 #### Caution
 
 As stated above, you should never work on an issue without being assigned. 
-Before starting your first commit, check out this link: http://coala.io/commit.
 
 #### Important
 
 An important part of working on issues is documenting your work in such a way that it is easy for others to read and understand.
 
+- Commit Guidelines: Before starting your first commit, check out this link: http://coala.io/commit.
 - For more information about how to style Python code according to the PEP8 code style convention, please check the following link: PEP8 Style Guide for Python code: https://www.python.org/dev/peps/pep-0008/
+
+If your commit message doesn't look good, and you wanna make changes to it, read [this](https://github.com/wtfpython-web/wtfpython-web/pull/15#issuecomment-399772374] comment.
 
 ## Step 3. Creating a Fork and Testing Your Changes
 
-This tutorial assumes you are working on your own fork. To fork the repository, go to the official repository of [wtfpython-web/wtfpython-web](https://github.com/wtfpython-web/wtfypython-web/) and click on the Fork button from the website interface.
+This tutorial assumes you are working on your own fork. To fork the repository, go to the official repository of [wtfpython-web/wtfpython-web](https://github.com/wtfpython-web/wtfypython-web/) and click on the "Fork" button from the website interface.
 
 To add your fork locally, simply run:
 
+```sh
 $ git remote add myfork fork_link
+```
 
 where `myfork` is the name of your fork, and `fork_link` is a link to your fork repository.
 
 #### Important
 
-It is important that you DO NOT make your changes on the master branch of your forked repository to avoid the following cases:
+It is important that you **DO NOT** make your changes on the `master` branch of your forked repository to avoid the following cases:
 
 - If you make a rebase to synchronize your repository to the original, every commit that is pushed to the remote master will be pulled in your master branch. Then if you make a pull request to commit your changes to the remote, the commits that got synced from the rebase will be recommitted along with your work in the pull request.
 - You cannot have two pull requests using the same branch name. Therefore, if your fork’s master has been used in a pull request and you decide to work on a different issue you will have to branch eventually. Differently every new commit that you make on your master branch will get attached to the initial pull request and that will result in altering the purpose of that request.
@@ -56,7 +63,7 @@ In order to avoid the above mentioned cases you can create a new branch where yo
 $ git checkout -b <branchname>
 ```
 
-Step 4. Sending Your Changes
+## Step 4. Sending Your Changes
 
 **Caution**
 
@@ -95,7 +102,7 @@ After creating a Pull Request, your PR moves to the review process, and all you 
 
 **Note**
 
-Reviewing code helps you to learn from other people’s mistakes so you can avoid making those same mistakes yourself in the future! Thus, you are improving yourself in the process.
+Reviewing code helps you to learn from other people’s mistakes so you can avoid making those same mistakes yourself in the future! Thus, you are improving yourself in the process. **And needless to mention, you'll be rewarded extra points in GSSoC for helping others by reviewing the code.**
 
 We highly encourage you to do reviews. Don’t be afraid of doing something wrong - there will always be someone looking over it before merging it to master.
 
