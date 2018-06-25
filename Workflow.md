@@ -26,7 +26,8 @@ Now pick an issue which isn’t assigned and which you would like to fix. Leave 
 
 #### Caution
 
-As stated above, you should never work on an issue without being assigned. 
+- As stated above, you should never work on an issue without being assigned. 
+- And you can only be assigned to one issue at a time (max 2, if you have already created a PR for your first one or if both the issues are related).
 
 #### Important
 
