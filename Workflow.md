@@ -22,7 +22,7 @@ Coming back to the workflow, we use GitHub to manage our repository. If you’re
 
 ## Step 2. Picking Up an Issue
 
-Now pick an issue which isn’t assigned and which you would like to fix. Leave a comment that you would like to be assigned to the issue. This way we don’t have multiple people working on the same issue at the same time. Now you can start working on it!
+Now pick an [issue which isn’t assigned](https://github.com/wtfpython-web/wtfpython-web/issues?q=is%3Aopen+is%3Aissue+no%3Aassignee) and which you would like to fix. Leave a comment that you would like to be assigned to the issue. This way we don’t have multiple people working on the same issue at the same time. Now you can start working on it!
 
 #### Caution
 
