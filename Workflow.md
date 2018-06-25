@@ -1,5 +1,7 @@
 # Workflow
 
+Please read through it carefully, it helps both the contributors (you guys) and maintainers be more efficient.
+
 ## Step 1. Get an Invitation to the Organization
 
 - To get assigned to an issue, you'll first have to invited by us to the organization!
@@ -28,6 +30,8 @@ Now pick an [issue which isn’t assigned](https://github.com/wtfpython-web/wtfp
 
 - As stated above, you should never work on an issue without being assigned. 
 - And you can only be assigned to one issue at a time (max 2, if you have already created a PR for your first one or if both the issues are related).
+- If you are inactive on an issue for long or don't have time to complete it, please get unassigned (by pinging on the channel), and let others do the job. Don't worry, it's not a bad thing to get unassigned from an issue, we want the project to move forward at a nice pace so that everyone is happy.
+- If there is no activity on an issue for 5 or more days, and you want to take this up, just ping the assignee in the comments if (s)he is still working. And if there's no response from their end in 24 hrs, we'll assign you to the issue.
 
 #### Important
 
